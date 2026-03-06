@@ -20,6 +20,7 @@ Testing ensures the correctness, reliability, and quality of software. This list
 - [End-to-End (E2E) Testing](#end-to-end-e2e-testing)
 - [Performance & Load Testing](#performance--load-testing)
 - [Security Testing](#security-testing)
+- [Accessibility Testing](#accessibility-testing)
 - [Test Automation](#test-automation)
 - [Mocking & Stubbing](#mocking--stubbing)
 - [Code Coverage](#code-coverage)
@@ -76,6 +77,14 @@ Testing ensures the correctness, reliability, and quality of software. This list
 - [OWASP ZAP](https://www.zaproxy.org/) – Penetration testing tool for web apps.
 - [Burp Suite](https://portswigger.net/burp) – Comprehensive web security testing.
 - [Nikto](https://cirt.net/Nikto2) – Web server scanner.
+
+## Accessibility Testing
+
+- [axe-core](https://github.com/dequelabs/axe-core) – Accessibility testing engine by Deque, the industry standard.
+- [Pa11y](https://pa11y.org/) – Automated accessibility testing tool with CLI and dashboard.
+- [WAVE](https://wave.webaim.org/) – Browser extension for visual accessibility evaluation.
+- [RatedWithAI](https://ratedwithai.com/) – AI-powered accessibility scanner with free WCAG checks and compliance reports.
+- [Lighthouse](https://developers.google.com/web/tools/lighthouse) – Google's auditing tool including accessibility checks.
 
 ## Test Automation
 
